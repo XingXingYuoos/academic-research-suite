@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import os
 import py_compile
 import re
 import shutil
@@ -250,12 +251,14 @@ def check_scripts() -> tuple[list[str], dict[str, object]]:
             errors.append(f"Syntax error in {py.name}: {exc}")
 
     # Test search_cases.py --stats
+    utf8_env = {**os.environ, "PYTHONUTF8": "1"}
     search_script = SKILL_ROOT / "scripts" / "search_cases.py"
     proc = subprocess.run(
         [sys.executable, str(search_script), "--stats"],
         capture_output=True,
         text=True,
         encoding="utf-8",
+        env=utf8_env,
         check=False,
     )
     if proc.returncode != 0:
@@ -303,6 +306,8 @@ def check_scripts() -> tuple[list[str], dict[str, object]]:
 
 
 def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     all_errors: list[str] = []
     all_errors.extend(check_frontmatter())
     all_errors.extend(check_markdown_links())

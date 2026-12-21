@@ -6,6 +6,7 @@ from collections import Counter
 import json
 from pathlib import Path
 import re
+import sys
 
 
 DATA = Path(__file__).resolve().parents[1] / "references" / "cases.jsonl"
@@ -56,6 +57,8 @@ def summarize(rows):
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("terms", nargs="*", help="All terms must occur in annotation text; case-insensitive")
     parser.add_argument("--case", action="append", default=[], type=case_id, help="Case ID; repeatable, union within IDs")
