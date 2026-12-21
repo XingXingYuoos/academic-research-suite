@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Research Suite"
+  short_description: "Unified top-venue research, dialectical writing, gallery-guided figures, tables, surveys, peer review, and evidence-bounded rebuttals"
+  default_prompt: "Use $academic-research-suite to run Gate-0 problem framing, pre-registered experiments, top-venue prose revision, AgentFigureGallery-guided publication figures, booktabs LaTeX tables, ACL Main survey audits, or Reviewer/AC-simulated rebuttals."

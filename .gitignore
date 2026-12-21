@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+.venv/
+skills/academic-research-suite/figure_gallery/outputs/
+skills/academic-research-suite/demo_assets/
+research_writing_output/

@@ -1,0 +1,103 @@
+{
+  "case_count": 500,
+  "unique_forums": 500,
+  "years": {
+    "2022": 250,
+    "2023": 250
+  },
+  "decisions": {
+    "accept": 250,
+    "reject": 250
+  },
+  "areas": {
+    "语言与序列": 76,
+    "视觉": 64,
+    "强化学习与控制": 67,
+    "理论与优化": 69,
+    "图与几何": 60,
+    "应用与其他学习问题": 60,
+    "生成与概率": 48,
+    "可靠性与社会影响": 56
+  },
+  "followup_status": {
+    "明确认可并更新评审": 14,
+    "明确解决或大部解决": 32,
+    "部分解决/仍有异议": 134,
+    "继续争议": 32,
+    "明确认可但评分保持": 6,
+    "仅感谢/评价变化": 19,
+    "当前评审正文有回应": 7,
+    "无后续/未知": 243,
+    "部分解决/仍有保留": 10,
+    "明确纠正误解": 1,
+    "后续未能确认解决": 1,
+    "明确认可/问题获答": 1
+  },
+  "viewing_depth": {
+    "焦点分支摘录核读": 291,
+    "焦点分支摘录核读；另查长段原文": 187,
+    "完整焦点分支查看": 22
+  },
+  "full_focus_branch_count": 22,
+  "additional_long_excerpt_inspection_count": 187,
+  "year_decision_followup_strata": {
+    "2022|accept|followup=True": 63,
+    "2022|accept|followup=False": 62,
+    "2022|reject|followup=True": 62,
+    "2022|reject|followup=False": 63,
+    "2023|accept|followup=True": 63,
+    "2023|accept|followup=False": 62,
+    "2023|reject|followup=True": 62,
+    "2023|reject|followup=False": 63
+  },
+  "area_origin": {
+    "inferred_from_metadata": 393,
+    "official_area": 107
+  },
+  "global_author_post_fallback_count": 19,
+  "global_author_post_fallback_ids": [
+    "C044",
+    "C053",
+    "C061",
+    "C071",
+    "C182",
+    "C231",
+    "C237",
+    "C276",
+    "C279",
+    "C323",
+    "C332",
+    "C333",
+    "C342",
+    "C349",
+    "C401",
+    "C414",
+    "C416",
+    "C463",
+    "C490"
+  ],
+  "insufficient_for_substantive_reply_quality_count": 8,
+  "insufficient_for_substantive_reply_quality_ids": [
+    "C071",
+    "C148",
+    "C276",
+    "C278",
+    "C279",
+    "C342",
+    "C414",
+    "C416"
+  ],
+  "all_matched_author_posts_after_decision_count": 4,
+  "all_matched_author_posts_after_decision_ids": [
+    "C237",
+    "C401",
+    "C414",
+    "C416"
+  ],
+  "public_note_count_in_selected_forums": 7225,
+  "matched_author_comments": 1178,
+  "matched_reviewer_followups": 355,
+  "annotated_ids_without_selected_record": [],
+  "selected_ids_without_annotation": [],
+  "interpretation_note": "所有统计仅描述本分层样本和归档匹配范围，不是ICLR总体或回复成功率。帖子总数是可用材料数量，不是完整阅读数量。"
+}

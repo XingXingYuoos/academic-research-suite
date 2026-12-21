@@ -1,0 +1,32 @@
+{
+  "source_repository": "https://github.com/qhjqhj00/iclr-openreview-reviews",
+  "source_asset": "https://github.com/qhjqhj00/iclr-openreview-reviews/releases/download/v1.0/iclr.tar.bz2",
+  "snapshot_date_claimed_by_source": "2026-05-08",
+  "verification_note": "本地四文件逐行JSON解析及SHA256用于复核一致性，不认证第三方来源真实性；未核验整包SHA，raw/2021残片未使用。",
+  "files": [
+    {
+      "path": "raw/2022/papers.jsonl",
+      "bytes": 7836319,
+      "jsonl_records": 2617,
+      "sha256": "bae43dbcd1a929afb4f3687f0a1e296b3825d7f417395367e4c0ee090b10d0b4"
+    },
+    {
+      "path": "raw/2022/reviews.jsonl",
+      "bytes": 147470533,
+      "jsonl_records": 44527,
+      "sha256": "dd1ea6672864949f25b430f9033b3e8426a7b8e22d08dcdef83880f129d15b4f"
+    },
+    {
+      "path": "raw/2023/papers.jsonl",
+      "bytes": 13204919,
+      "jsonl_records": 3792,
+      "sha256": "6fb56c1ab5734285cc7a25bcc4b32762d8cae68bfcb55acf98b7830a5e2cf199"
+    },
+    {
+      "path": "raw/2023/reviews.jsonl",
+      "bytes": 207184607,
+      "jsonl_records": 62147,
+      "sha256": "b3ad35ce8c570d1cf91657c46fdc724a78768484fdc7b026562da9de41efd134"
+    }
+  ]
+}
