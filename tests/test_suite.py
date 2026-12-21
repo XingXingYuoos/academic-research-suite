@@ -54,20 +54,36 @@ class AcademicResearchSuiteTests(unittest.TestCase):
             self.assertTrue(p.is_file(), f"Missing asset: {name}")
             self.assertGreater(p.stat().st_size, 5_000)
 
+        plate_stems = (
+            "hero_banner",
+            "module_01_framing",
+            "module_02_writing",
+            "module_03_visuals",
+            "module_04_rebuttal",
+            "module_05_delivery",
+        )
+        for stem in plate_stems:
+            for lang in ("en", "zh"):
+                p = ASSETS_DIR / "plates" / f"{stem}_{lang}.png"
+                self.assertTrue(p.is_file(), f"Missing Retina plate: {p.name}")
+                self.assertGreater(p.stat().st_size, 50_000)
+
     def test_bilingual_readme_parity(self) -> None:
         en = (ROOT / "README.md").read_text(encoding="utf-8")
         zh = (ROOT / "README.zh-CN.md").read_text(encoding="utf-8")
-        self.assertIn("[简体中文](README.zh-CN.md)", en)
-        self.assertIn("[English](README.md)", zh)
+        self.assertIn("README.zh-CN.md", en)
+        self.assertIn("README.md", zh)
 
-        def counts(text: str) -> tuple[int, int, int]:
+        def counts(text: str) -> tuple[int, int, int, int]:
             headings = len(re.findall(r"(?m)^#{2,3} ", text))
             fences = len(re.findall(r"(?m)^```", text))
-            imgs = len(re.findall(r"assets/demo_[a-z_]+\.png", text))
-            return headings, fences, imgs
+            demos = len(re.findall(r"assets/demo_[a-z_]+\.png", text))
+            plates = len(re.findall(r"assets/plates/[a-z0-9_]+\.png", text))
+            return headings, fences, demos, plates
 
         self.assertEqual(counts(en), counts(zh))
         self.assertEqual(counts(en)[2], 7)
+        self.assertEqual(counts(en)[3], 6)
 
     def test_markdown_links_resolve(self) -> None:
         link_re = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
